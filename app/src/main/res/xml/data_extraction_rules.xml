@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Android 12+ backup / transfer rules.
+   SEC-03: the PIN hash is excluded from both cloud backup and device-to-device transfer;
+   temporary import files and daydan_device.xml (this phone's own values) are excluded too.
+   Everything else, including the five Daydan stores and the private images, is backed up and transferred.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="daydan_security.xml" />
+        <exclude domain="sharedpref" path="daydan_device.xml" />
+        <exclude domain="file" path="daydan_import_staging/" />
+        <exclude domain="file" path="daydan_import_journal.json" />
+        <exclude domain="file" path="daydan_import_journal.json.tmp" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="daydan_security.xml" />
+        <exclude domain="sharedpref" path="daydan_device.xml" />
+        <exclude domain="file" path="daydan_import_staging/" />
+        <exclude domain="file" path="daydan_import_journal.json" />
+        <exclude domain="file" path="daydan_import_journal.json.tmp" />
+    </device-transfer>
+</data-extraction-rules>

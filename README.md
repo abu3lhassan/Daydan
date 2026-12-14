@@ -1,0 +1,105 @@
+<h1 align="center">دَيْدَن · Daydan</h1>
+
+<p align="center">
+  <strong>رفيق المؤمن اليومي</strong><br>
+  A daily companion for Twelver Shia believers
+</p>
+
+<p align="center">
+  Android 8+ &nbsp;·&nbsp; Kotlin &nbsp;·&nbsp; Jetpack Compose &nbsp;·&nbsp; العربية &amp; English
+</p>
+
+<p align="center">
+  <a href="https://github.com/abu3lhassan/Daydan/releases/latest"><strong>تحميل التطبيق · Download</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#المزايا">المزايا</a>
+  &nbsp;·&nbsp;
+  <a href="#english">English</a>
+  &nbsp;·&nbsp;
+  <a href="https://abu3lhassan.github.io/Daydan/privacy/">الخصوصية</a>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/01-today.jpg" width="19%" alt="اليوم: التاريخ الهجري والصلاة القادمة">
+  <img src="docs/screenshots/02-calendar.jpg" width="19%" alt="التقويم الهجري والميلادي">
+  <img src="docs/screenshots/03-prayer.jpg" width="19%" alt="مواقيت الصلاة على الطريقة الجعفرية">
+  <img src="docs/screenshots/04-qibla.jpg" width="19%" alt="بوصلة القبلة وطور القمر">
+  <img src="docs/screenshots/05-places.jpg" width="19%" alt="الأماكن المحفوظة">
+</p>
+
+<div dir="rtl">
+
+## عن دَيْدَن
+
+«دَيْدَن» تعني العادة والطريقة الثابتة. تطبيق أندرويد يجمع ما يحتاجه المؤمن من أتباع مدرسة أهل البيت عليهم السلام في يومه: تقويم هجري يبدأ يومه من المغرب، ومواقيت الصلاة على الطريقة الجعفرية، والقبلة، والسبحة، والتذكيرات والمهام والملاحظات، والعدّ التنازلي للأيام المنتظرة، وحفظ الأماكن ومشاركتها ودعوات المناسبات.
+
+لا إعلانات، ولا حسابات، ولا أدوات تتبّع. بياناتك تبقى في جوالك.
+
+## المزايا
+
+- **التقويم الهجري:** يبدأ اليوم الهجري من المغرب في مدينتك. بدايات الشهور تُضبط حسب إعلان مرجعك، وتتحدّث تلقائيًا من تقويم جمعية الفلك بالقطيف كبدايات متوقّعة لا تُغيّر ما أكّدته أنت.
+- **مواقيت الصلاة:** على الطريقة الجعفرية بزوايا تقويم جمعية الفلك بالقطيف، مع منتصف الليل الشرعي وتنبيه الأذان لكل صلاة.
+- **القبلة:** بوصلة تعرض اتجاه الكعبة والمسافة إليها، مع طور القمر الليلة.
+- **السبحة:** 33 و34 و100 وتسبيح الزهراء عليها السلام، أو بلا حدّ.
+- **التذكيرات والمهام والملاحظات:** بتاريخ هجري أو ميلادي، مع تنبيه في الوقت.
+- **العدّ التنازلي:** للأيام المنتظرة، مع أداة على الشاشة الرئيسية.
+- **الأماكن والدعوات:** احفظ أماكنك من روابط قوقل ماب، صنّفها وقيّمها، وأنشئ دعوات المناسبات وشاركها بنص ورابط ورمز QR.
+- **الخصوصية والأمان:** قفل بالرمز أو البصمة، ونسخ احتياطي في ملف تختاره أنت.
+- **واجهة عربية وإنجليزية،** ووضع داكن وفاتح.
+
+## التحميل والتثبيت
+
+1. حمّل ملف `Daydan-1.0.0.apk` من صفحة [الإصدارات](https://github.com/abu3lhassan/Daydan/releases/latest).
+2. افتحه من جوالك، واسمح بتثبيت التطبيقات من هذا المصدر إذا طلب أندرويد ذلك.
+3. يحتاج أندرويد 8 أو أحدث.
+
+النسخة موقّعة. التحديثات القادمة تُثبَّت فوقها مباشرة بدون فقد بياناتك.
+
+## الخصوصية
+
+يتصل دَيْدَن بالإنترنت لأمرين فقط: تنزيل تقويم جمعية الفلك بالقطيف مرة في الأسبوع لبدايات الشهور، وفتح رابط قوقل ماب حين تطلب ذلك لتحديد مدينتك. لا يرسل بياناتك إلى أي جهة. التفاصيل في [سياسة الخصوصية](https://abu3lhassan.github.io/Daydan/privacy/).
+
+</div>
+
+---
+
+<a id="english"></a>
+
+## English
+
+**Daydan** (Arabic for *a steady habit*) is an Android app for Twelver Shia believers. It brings a believer's daily needs together in one place:
+
+- **Hijri calendar** whose day starts at maghrib in your city. Month starts follow your marja's announcement; expected starts update automatically from the Qatif Astronomy Society calendar and never override a month you confirmed.
+- **Prayer times** by the Ja'fari method, using the Qatif Astronomy Society calendar's angles, with legal midnight and an adhan alert per prayer.
+- **Qibla compass** with distance to the Kaaba, and tonight's moon phase.
+- **Tasbih counter:** 33, 34, 100, Tasbih al-Zahra, or unlimited.
+- **Reminders, tasks and notes** on Hijri or Gregorian dates.
+- **Countdowns** with a home-screen widget.
+- **Places and invitations:** save places from Google Maps links, rate and categorise them, and share invitations as text, link and QR code.
+- **Lock** with a PIN or fingerprint, and **backup** to a file you choose.
+- Arabic and English interface, dark and light themes.
+
+No ads, no accounts, no trackers. Your data stays on your phone.
+
+### Install
+
+Download `Daydan-1.0.0.apk` from [Releases](https://github.com/abu3lhassan/Daydan/releases/latest) and open it on an Android 8+ phone. The APK is signed, so future versions install over it and keep your data.
+
+### Build from source
+
+Requires Android Studio (JDK 17+).
+
+```bash
+./gradlew :app:assembleDebug        # debug build
+./gradlew :app:testDebugUnitTest    # unit tests
+```
+
+A signed release build reads the keystore from the `DAYDAN_KEYSTORE` and `DAYDAN_KEYSTORE_PASSWORD` environment variables (see `app/build.gradle.kts`). Without them the release build is unsigned.
+
+### Credits
+
+- Idea and development: Eng. Ali Hussain Al-Hanabi
+- Month starts and prayer-time method: [Qatif Astronomy Society](https://qasweb.org) calendar
+- Title font: [Amiri](https://github.com/aliftype/amiri), SIL Open Font License 1.1 (`docs/licenses/Amiri-OFL.txt`)
+
+<p align="center" dir="rtl">فكرة وتطوير: المهندس علي حسين الحنابي</p>

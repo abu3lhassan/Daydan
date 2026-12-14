@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="daydan_images" path="daydan_images/" />
+    <!-- temporary QR images only (cache/daydan_qr); no other cache content is shared -->
+    <cache-path name="daydan_qr" path="daydan_qr/" />
+</paths>

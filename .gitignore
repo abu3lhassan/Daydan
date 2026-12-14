@@ -1,0 +1,62 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Android / Gradle
+.gradle/
+build/
+*/build/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Kotlin / generated
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing keys / secrets
+key/
+Key/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Environment / secrets
+.env
+.env.*
+secrets.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+# Release outputs
+app/release/
+
+# Brainstorm mockups and plan workspaces (local only)
+.superpowers/
+.claude/
+
+# release signing: the upload key and its passwords never go into git
+keystore.properties
+*.jks
+*.keystore

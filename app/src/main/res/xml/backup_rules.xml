@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Android Auto Backup rules (Android 6 to 11). Android 12+ uses data_extraction_rules.xml.
+   SEC-03: the PIN hash is never part of Android's backup; temporary import files are not backed up.
+   daydan_device.xml holds values that belong to this phone only (automatic backup file, alarm marker, widget
+   choices, Google Calendar mapping). Everything else is backed up: places, categories, invitations, settings,
+   daydan_calendar, daydan_tasks, daydan_reminders, daydan_notes, daydan_countdowns and the private images.
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="daydan_security.xml" />
+    <exclude domain="sharedpref" path="daydan_device.xml" />
+    <exclude domain="file" path="daydan_import_staging/" />
+    <exclude domain="file" path="daydan_import_journal.json" />
+    <exclude domain="file" path="daydan_import_journal.json.tmp" />
+</full-backup-content>
