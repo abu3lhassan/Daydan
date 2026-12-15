@@ -40,6 +40,7 @@
 - **التقويم الهجري:** يبدأ اليوم الهجري من المغرب في مدينتك. بدايات الشهور تُضبط حسب إعلان مرجعك، وتتحدّث تلقائيًا من تقويم جمعية الفلك بالقطيف كبدايات متوقّعة لا تُغيّر ما أكّدته أنت.
 - **مواقيت الصلاة:** على الطريقة الجعفرية بزوايا تقويم جمعية الفلك بالقطيف، مع منتصف الليل الشرعي وتنبيه الأذان لكل صلاة بتكبير أذان قناة الصراط (بإذن القناة).
 - **القرآن الكريم:** بالرسم العثماني، مع الختمة والعلامات.
+- **القراءة:** علامات مرجعية في كل الكتب، ومكان القراءة محفوظ، وعلامة «اكتملت القراءة» تضعها بنفسك.
 - **الأعمال والعبادات:** الأدعية والزيارات وأعمال الأيام والشهور والتعقيبات من مفاتيح الجنان، ودعاء التوسل، والأدعية الرجبية، ودعاء الندبة وزيارات الناحية والرضا وآل ياسين من المزار الكبير، ونهج البلاغة، وأذكار الصباح والمساء، مع بحث في كل النصوص.
 - **العمرة والحج:** خطوات العمرة المفردة وعدّاد الأشواط، ومناسك الحج للإمام السيد علي الخامنئي، وآداب الطواف والسعي وأدعيتهما من ملحقات مناسك السيد السيستاني.
 - **تنبيهات الأعمال:** دعاء كميل ليلة الجمعة، ودعاء التوسل ليلة الأربعاء، ودعاء الندبة يوم الجمعة، وزيارة عاشوراء، وأذكار الصباح والمساء، وليلة المناسبة الدينية. التنبيه يفتح على النص مباشرة.
@@ -56,7 +57,7 @@
 
 ## التحميل والتثبيت
 
-1. حمّل ملف `Daydan-2.0.0.apk` من صفحة [الإصدارات](https://github.com/abu3lhassan/Daydan/releases/latest).
+1. حمّل ملف `Daydan-2.0.2.apk` من صفحة [الإصدارات](https://github.com/abu3lhassan/Daydan/releases/latest).
 2. افتحه من جوالك، واسمح بتثبيت التطبيقات من هذا المصدر إذا طلب أندرويد ذلك.
 3. يحتاج أندرويد 8 أو أحدث.
 
@@ -79,6 +80,7 @@
 - **Hijri calendar** whose day starts at maghrib in your city. Month starts follow your marja's announcement; expected starts update automatically from the Qatif Astronomy Society calendar and never override a month you confirmed.
 - **Prayer times** by the Ja'fari method, using the Qatif Astronomy Society calendar's angles, with legal midnight and an adhan alert per prayer, playing the takbir of Al-Sirat channel's adhan (with the channel's permission).
 - **Quran** in the Uthmani script, with a khatma tracker and bookmarks.
+- **Reading:** bookmarks in every book, your place kept, and a "read to the end" mark you set yourself.
 - **Worship library:** du'as, ziyarat, amal and ta'qibat from Mafatih al-Jinan; Du'a al-Tawassul; the Rajab du'as; Du'a al-Nudba and the al-Nahiya, al-Rida and Al Yasin ziyarat from al-Mazar al-Kabir; Nahj al-Balagha; morning and evening adhkar. All searchable.
 - **Umrah and Hajj:** Umrah al-Mufrada steps with a lap counter, Imam Khamenei's Manasik al-Hajj, and the adab and du'as of tawaf and sa'i from Sayyid Sistani's Manasik appendix.
 - **Devotion reminders:** Kumayl on Thursday night, Tawassul on Tuesday night, Nudba on Friday, Ziyarat Ashura, morning and evening adhkar, and the eve of religious occasions. Each opens its text.
@@ -97,7 +99,7 @@ No ads, no accounts, no trackers. Your data stays on your phone.
 
 ### Install
 
-Download `Daydan-2.0.0.apk` from [Releases](https://github.com/abu3lhassan/Daydan/releases/latest) and open it on an Android 8+ phone. The APK is signed, so future versions install over it and keep your data.
+Download `Daydan-2.0.2.apk` from [Releases](https://github.com/abu3lhassan/Daydan/releases/latest) and open it on an Android 8+ phone. The APK is signed, so future versions install over it and keep your data.
 
 ### Build from source
 
