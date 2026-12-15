@@ -23,7 +23,7 @@
   <img src="docs/screenshots/01-today.jpg" width="19%" alt="اليوم: التاريخ الهجري والصلاة القادمة">
   <img src="docs/screenshots/02-calendar.jpg" width="19%" alt="التقويم الهجري والميلادي">
   <img src="docs/screenshots/03-prayer.jpg" width="19%" alt="مواقيت الصلاة على الطريقة الجعفرية">
-  <img src="docs/screenshots/04-qibla.jpg" width="19%" alt="بوصلة القبلة وطور القمر">
+  <img src="docs/screenshots/04-worship.jpg" width="19%" alt="الأعمال والعبادات: القرآن والأدعية والزيارات">
   <img src="docs/screenshots/05-places.jpg" width="19%" alt="الأماكن المحفوظة">
 </p>
 
@@ -31,7 +31,7 @@
 
 ## عن دَيْدَن
 
-«دَيْدَن» تعني العادة والطريقة الثابتة. تطبيق أندرويد يجمع ما يحتاجه المؤمن من أتباع مدرسة أهل البيت عليهم السلام في يومه: تقويم هجري يبدأ يومه من المغرب، ومواقيت الصلاة على الطريقة الجعفرية، والقبلة، والسبحة، والتذكيرات والمهام والملاحظات، والعدّ التنازلي للأيام المنتظرة، وحفظ الأماكن ومشاركتها ودعوات المناسبات.
+«دَيْدَن» تعني العادة والطريقة الثابتة. تطبيق أندرويد يجمع ما يحتاجه المؤمن من أتباع مدرسة أهل البيت عليهم السلام في يومه: تقويم هجري يبدأ يومه من المغرب، ومواقيت الصلاة على الطريقة الجعفرية، والقرآن والأدعية والزيارات والأعمال، والسبحة، والتذكيرات والمهام والملاحظات، والعدّ التنازلي للأيام المنتظرة، وحفظ الأماكن ومشاركتها ودعوات المناسبات.
 
 لا إعلانات، ولا حسابات، ولا أدوات تتبّع. بياناتك تبقى في جوالك.
 
@@ -39,17 +39,24 @@
 
 - **التقويم الهجري:** يبدأ اليوم الهجري من المغرب في مدينتك. بدايات الشهور تُضبط حسب إعلان مرجعك، وتتحدّث تلقائيًا من تقويم جمعية الفلك بالقطيف كبدايات متوقّعة لا تُغيّر ما أكّدته أنت.
 - **مواقيت الصلاة:** على الطريقة الجعفرية بزوايا تقويم جمعية الفلك بالقطيف، مع منتصف الليل الشرعي وتنبيه الأذان لكل صلاة.
-- **القبلة:** بوصلة تعرض اتجاه الكعبة والمسافة إليها، مع طور القمر الليلة.
+- **القرآن الكريم:** بالرسم العثماني، مع الختمة والعلامات.
+- **الأعمال والعبادات:** الأدعية والزيارات وأعمال الأيام والشهور والتعقيبات من مفاتيح الجنان، ودعاء التوسل، ودعاء الندبة وزيارات الناحية والرضا وآل ياسين من المزار الكبير، ونهج البلاغة، وأذكار الصباح والمساء، مع بحث في كل النصوص.
+- **العمرة والحج:** خطوات العمرة المفردة وعدّاد الأشواط، ومناسك الحج للإمام السيد علي الخامنئي، وآداب الطواف والسعي وأدعيتهما من ملحقات مناسك السيد السيستاني.
+- **تنبيهات الأعمال:** دعاء كميل ليلة الجمعة، ودعاء التوسل ليلة الأربعاء، ودعاء الندبة يوم الجمعة، وزيارة عاشوراء، وأذكار الصباح والمساء، وليلة المناسبة الدينية. التنبيه يفتح على النص مباشرة.
+- **القضاء:** عدّاد لما عليك من صلاة وصيام، ينتقل مع النسخة الاحتياطية.
+- **مشاركة كصورة:** اضغط مطوّلًا على فقرة أو آية وشاركها صورةً مع اسم مصدرها.
+- **طور القمر** الليلة، والبدر والمحاق القادمان.
 - **السبحة:** 33 و34 و100 وتسبيح الزهراء عليها السلام، أو بلا حدّ.
 - **التذكيرات والمهام والملاحظات:** بتاريخ هجري أو ميلادي، مع تنبيه في الوقت.
 - **العدّ التنازلي:** للأيام المنتظرة، مع أداة على الشاشة الرئيسية.
+- **أداة مواقيت الصلاة:** التاريخ الهجري والصلاة القادمة ومواقيت اليوم على الشاشة الرئيسية.
 - **الأماكن والدعوات:** احفظ أماكنك من روابط قوقل ماب، صنّفها وقيّمها، وأنشئ دعوات المناسبات وشاركها بنص ورابط ورمز QR.
 - **الخصوصية والأمان:** قفل بالرمز أو البصمة، ونسخ احتياطي في ملف تختاره أنت.
 - **واجهة عربية وإنجليزية،** ووضع داكن وفاتح.
 
 ## التحميل والتثبيت
 
-1. حمّل ملف `Daydan-1.0.0.apk` من صفحة [الإصدارات](https://github.com/abu3lhassan/Daydan/releases/latest).
+1. حمّل ملف `Daydan-2.0.0.apk` من صفحة [الإصدارات](https://github.com/abu3lhassan/Daydan/releases/latest).
 2. افتحه من جوالك، واسمح بتثبيت التطبيقات من هذا المصدر إذا طلب أندرويد ذلك.
 3. يحتاج أندرويد 8 أو أحدث.
 
@@ -71,10 +78,17 @@
 
 - **Hijri calendar** whose day starts at maghrib in your city. Month starts follow your marja's announcement; expected starts update automatically from the Qatif Astronomy Society calendar and never override a month you confirmed.
 - **Prayer times** by the Ja'fari method, using the Qatif Astronomy Society calendar's angles, with legal midnight and an adhan alert per prayer.
-- **Qibla compass** with distance to the Kaaba, and tonight's moon phase.
+- **Quran** in the Uthmani script, with a khatma tracker and bookmarks.
+- **Worship library:** du'as, ziyarat, amal and ta'qibat from Mafatih al-Jinan; Du'a al-Tawassul; Du'a al-Nudba and the al-Nahiya, al-Rida and Al Yasin ziyarat from al-Mazar al-Kabir; Nahj al-Balagha; morning and evening adhkar. All searchable.
+- **Umrah and Hajj:** Umrah al-Mufrada steps with a lap counter, Imam Khamenei's Manasik al-Hajj, and the adab and du'as of tawaf and sa'i from Sayyid Sistani's Manasik appendix.
+- **Devotion reminders:** Kumayl on Thursday night, Tawassul on Tuesday night, Nudba on Friday, Ziyarat Ashura, morning and evening adhkar, and the eve of religious occasions. Each opens its text.
+- **Qada tracker** for missed prayers and fasts, carried in the backup.
+- **Share as image:** long-press a passage or an ayah to share it as an image with its source.
+- Tonight's **moon phase**.
 - **Tasbih counter:** 33, 34, 100, Tasbih al-Zahra, or unlimited.
 - **Reminders, tasks and notes** on Hijri or Gregorian dates.
 - **Countdowns** with a home-screen widget.
+- **Prayer widget:** the Hijri date, the next prayer and today's times on the home screen.
 - **Places and invitations:** save places from Google Maps links, rate and categorise them, and share invitations as text, link and QR code.
 - **Lock** with a PIN or fingerprint, and **backup** to a file you choose.
 - Arabic and English interface, dark and light themes.
@@ -83,7 +97,7 @@ No ads, no accounts, no trackers. Your data stays on your phone.
 
 ### Install
 
-Download `Daydan-1.0.0.apk` from [Releases](https://github.com/abu3lhassan/Daydan/releases/latest) and open it on an Android 8+ phone. The APK is signed, so future versions install over it and keep your data.
+Download `Daydan-2.0.0.apk` from [Releases](https://github.com/abu3lhassan/Daydan/releases/latest) and open it on an Android 8+ phone. The APK is signed, so future versions install over it and keep your data.
 
 ### Build from source
 
@@ -100,6 +114,9 @@ A signed release build reads the keystore from the `DAYDAN_KEYSTORE` and `DAYDAN
 
 - Idea and development: Eng. Ali Hussain Al-Hanabi
 - Month starts and prayer-time method: [Qatif Astronomy Society](https://qasweb.org) calendar
-- Title font: [Amiri](https://github.com/aliftype/amiri), SIL Open Font License 1.1 (`docs/licenses/Amiri-OFL.txt`)
+- Fonts: Amiri, Amiri Quran, Scheherazade New, Lateef, Noto Naskh Arabic and Markazi Text, SIL Open Font License 1.1
+- Quran text: [Tanzil Project](https://tanzil.net), Uthmani script 1.1, CC BY 3.0, unchanged
+- Mafatih al-Jinan, Nahj al-Balagha and al-Mazar al-Kabir: [OpenITI](https://openiti.org) corpus, CC BY-NC-SA 4.0
+- Manasik al-Hajj of Imam Sayyid Ali Khamenei (Islamic Maarif Network, 2011), and the tawaf and sa'i appendix of Sayyid Ali Sistani's Manasik ([sistani.org](https://www.sistani.org)), reproduced unchanged
 
 <p align="center" dir="rtl">فكرة وتطوير: المهندس علي حسين الحنابي</p>
