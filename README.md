@@ -57,7 +57,7 @@
 
 ## التحميل والتثبيت
 
-1. حمّل ملف `Daydan-2.0.2.apk` من صفحة [الإصدارات](https://github.com/abu3lhassan/Daydan/releases/latest).
+1. حمّل ملف `Daydan-2.2.0.apk` من صفحة [الإصدارات](https://github.com/abu3lhassan/Daydan/releases/latest).
 2. افتحه من جوالك، واسمح بتثبيت التطبيقات من هذا المصدر إذا طلب أندرويد ذلك.
 3. يحتاج أندرويد 8 أو أحدث.
 
@@ -99,7 +99,7 @@ No ads, no accounts, no trackers. Your data stays on your phone.
 
 ### Install
 
-Download `Daydan-2.0.2.apk` from [Releases](https://github.com/abu3lhassan/Daydan/releases/latest) and open it on an Android 8+ phone. The APK is signed, so future versions install over it and keep your data.
+Download `Daydan-2.2.0.apk` from [Releases](https://github.com/abu3lhassan/Daydan/releases/latest) and open it on an Android 8+ phone. The APK is signed, so future versions install over it and keep your data.
 
 ### Build from source
 
