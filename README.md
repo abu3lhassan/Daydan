@@ -42,7 +42,8 @@
 - **القرآن الكريم:** بالرسم العثماني، مع الختمة والعلامات.
 - **القراءة:** علامات مرجعية في كل الكتب، ومكان القراءة محفوظ، وعلامة «اكتملت القراءة» تضعها بنفسك.
 - **الأعمال والعبادات:** الأدعية والزيارات وأعمال الأيام والشهور والتعقيبات من مفاتيح الجنان، ودعاء التوسل، والأدعية الرجبية، ودعاء الندبة وزيارات الناحية والرضا وآل ياسين من المزار الكبير، ونهج البلاغة، وأذكار الصباح والمساء، مع بحث في كل النصوص.
-- **العمرة والحج:** خطوات العمرة المفردة وعدّاد الأشواط، ومناسك الحج للإمام السيد علي الخامنئي، وآداب الطواف والسعي وأدعيتهما من ملحقات مناسك السيد السيستاني.
+- **دليل العمرة المفردة:** خطوة بخطوة للرجال والنساء، بأحكام المرجع الذي تختاره: السيد الخامنئي (قدس سره) أو السيد السيستاني (دام ظله) أو السيد الخوئي (قدس سره). فيه الأدعية ومسائل الشك والنقص وعدّاد الأشواط، ورحلة مستقلة لكل شخص معك، ويعمل بدون إنترنت.
+- **الحج:** مناسك الحج للإمام السيد علي الخامنئي، وآداب الطواف والسعي وأدعيتهما من ملحقات مناسك السيد السيستاني.
 - **تنبيهات الأعمال:** دعاء كميل ليلة الجمعة، ودعاء التوسل ليلة الأربعاء، ودعاء الندبة يوم الجمعة، وزيارة عاشوراء، وأذكار الصباح والمساء، وليلة المناسبة الدينية. التنبيه يفتح على النص مباشرة.
 - **القضاء:** عدّاد لما عليك من صلاة وصيام، ينتقل مع النسخة الاحتياطية.
 - **مشاركة كصورة:** اضغط مطوّلًا على فقرة أو آية وشاركها صورةً مع اسم مصدرها.
@@ -57,7 +58,7 @@
 
 ## التحميل والتثبيت
 
-1. حمّل ملف `Daydan-2.2.0.apk` من صفحة [الإصدارات](https://github.com/abu3lhassan/Daydan/releases/latest).
+1. حمّل ملف `Daydan-2.3.2.apk` من صفحة [الإصدارات](https://github.com/abu3lhassan/Daydan/releases/latest).
 2. افتحه من جوالك، واسمح بتثبيت التطبيقات من هذا المصدر إذا طلب أندرويد ذلك.
 3. يحتاج أندرويد 8 أو أحدث.
 
@@ -82,7 +83,8 @@
 - **Quran** in the Uthmani script, with a khatma tracker and bookmarks.
 - **Reading:** bookmarks in every book, your place kept, and a "read to the end" mark you set yourself.
 - **Worship library:** du'as, ziyarat, amal and ta'qibat from Mafatih al-Jinan; Du'a al-Tawassul; the Rajab du'as; Du'a al-Nudba and the al-Nahiya, al-Rida and Al Yasin ziyarat from al-Mazar al-Kabir; Nahj al-Balagha; morning and evening adhkar. All searchable.
-- **Umrah and Hajj:** Umrah al-Mufrada steps with a lap counter, Imam Khamenei's Manasik al-Hajj, and the adab and du'as of tawaf and sa'i from Sayyid Sistani's Manasik appendix.
+- **Umrah al-Mufrada guide:** step by step for men and women, with the rulings of the marja you choose: Sayyid Khamenei, Sayyid Sistani or Sayyid Khoei. It has the du'as, cases of doubt and omission, a lap counter and a separate journey for each person with you, and works offline.
+- **Hajj:** Imam Khamenei's Manasik al-Hajj, and the adab and du'as of tawaf and sa'i from Sayyid Sistani's Manasik appendix.
 - **Devotion reminders:** Kumayl on Thursday night, Tawassul on Tuesday night, Nudba on Friday, Ziyarat Ashura, morning and evening adhkar, and the eve of religious occasions. Each opens its text.
 - **Qada tracker** for missed prayers and fasts, carried in the backup.
 - **Share as image:** long-press a passage or an ayah to share it as an image with its source.
@@ -99,7 +101,7 @@ No ads, no accounts, no trackers. Your data stays on your phone.
 
 ### Install
 
-Download `Daydan-2.2.0.apk` from [Releases](https://github.com/abu3lhassan/Daydan/releases/latest) and open it on an Android 8+ phone. The APK is signed, so future versions install over it and keep your data.
+Download `Daydan-2.3.2.apk` from [Releases](https://github.com/abu3lhassan/Daydan/releases/latest) and open it on an Android 8+ phone. The APK is signed, so future versions install over it and keep your data.
 
 ### Build from source
 
