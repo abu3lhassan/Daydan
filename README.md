@@ -40,7 +40,7 @@
 - **التقويم الهجري:** يبدأ اليوم الهجري من المغرب في مدينتك. بدايات الشهور تُضبط حسب إعلان مرجعك، وتتحدّث تلقائيًا من تقويم جمعية الفلك بالقطيف كبدايات متوقّعة لا تُغيّر ما أكّدته أنت.
 - **مواقيت الصلاة:** على الطريقة الجعفرية بزوايا تقويم جمعية الفلك بالقطيف، مع منتصف الليل الشرعي وتنبيه الأذان لكل صلاة بتكبير أذان قناة الصراط (بإذن القناة).
 - **القرآن الكريم:** بالرسم العثماني، مع الختمة والعلامات.
-- **القراءة:** علامات مرجعية في كل الكتب، ومكان القراءة محفوظ، وعلامة «اكتملت القراءة» تضعها بنفسك.
+- **القراءة:** كل دعاء وزيارة لوحده، ونصّه متصل، والفضل والمقدمات والشرح مطوية تفتحها متى شئت. علامات مرجعية في كل الكتب، ومكان القراءة محفوظ، وعلامة «اكتملت القراءة» تضعها بنفسك.
 - **الأعمال والعبادات:** الأدعية والزيارات وأعمال الأيام والشهور والتعقيبات من مفاتيح الجنان، ودعاء التوسل، والأدعية الرجبية، ودعاء الندبة وزيارات الناحية والرضا وآل ياسين من المزار الكبير، ونهج البلاغة، وأذكار الصباح والمساء، مع بحث في كل النصوص.
 - **دليل العمرة المفردة:** خطوة بخطوة للرجال والنساء، بأحكام المرجع الذي تختاره: السيد الخامنئي (قدس سره) أو السيد السيستاني (دام ظله) أو السيد الخوئي (قدس سره). فيه الأدعية ومسائل الشك والنقص وعدّاد الأشواط، ورحلة مستقلة لكل شخص معك، ويعمل بدون إنترنت.
 - **الحج:** مناسك الحج للإمام السيد علي الخامنئي، وآداب الطواف والسعي وأدعيتهما من ملحقات مناسك السيد السيستاني.
@@ -81,7 +81,7 @@
 - **Hijri calendar** whose day starts at maghrib in your city. Month starts follow your marja's announcement; expected starts update automatically from the Qatif Astronomy Society calendar and never override a month you confirmed.
 - **Prayer times** by the Ja'fari method, using the Qatif Astronomy Society calendar's angles, with legal midnight and an adhan alert per prayer, playing the takbir of Al-Sirat channel's adhan (with the channel's permission).
 - **Quran** in the Uthmani script, with a khatma tracker and bookmarks.
-- **Reading:** bookmarks in every book, your place kept, and a "read to the end" mark you set yourself.
+- **Reading:** every du'a and ziyara on its own, its text unbroken, with virtues, introductions and remarks folded away until you open them; bookmarks in every book, your place kept, and a "read to the end" mark you set yourself.
 - **Worship library:** du'as, ziyarat, amal and ta'qibat from Mafatih al-Jinan; Du'a al-Tawassul; the Rajab du'as; Du'a al-Nudba and the al-Nahiya, al-Rida and Al Yasin ziyarat from al-Mazar al-Kabir; Nahj al-Balagha; morning and evening adhkar. All searchable.
 - **Umrah al-Mufrada guide:** step by step for men and women, with the rulings of the marja you choose: Sayyid Khamenei, Sayyid Sistani or Sayyid Khoei. It has the du'as, cases of doubt and omission, a lap counter and a separate journey for each person with you, and works offline.
 - **Hajj:** Imam Khamenei's Manasik al-Hajj, and the adab and du'as of tawaf and sa'i from Sayyid Sistani's Manasik appendix.
