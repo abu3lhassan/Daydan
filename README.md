@@ -37,6 +37,9 @@
 
 ## المزايا
 
+- **وِردك اليوم:** أعمال نهارك، وبعد المغرب أعمال ليلتك، في بطاقة واحدة تفتح منها النص وتأشّر على ما أتممته. الأعمال المؤرخة من مفاتيح الجنان.
+- **وضع الزائر:** أعمال كل مشهد خطوة بخطوة، من الاستئذان إلى الوداع، بدون إنترنت.
+- **وضع كبار السن:** خط أكبر في كل الشاشات وقائمة أقصر.
 - **التقويم الهجري:** يبدأ اليوم الهجري من المغرب في مدينتك. بدايات الشهور تُضبط حسب إعلان مرجعك، وتتحدّث تلقائيًا من تقويم جمعية الفلك بالقطيف كبدايات متوقّعة لا تُغيّر ما أكّدته أنت.
 - **مواقيت الصلاة:** على الطريقة الجعفرية بزوايا تقويم جمعية الفلك بالقطيف، مع منتصف الليل الشرعي وتنبيه الأذان لكل صلاة بتكبير أذان قناة الصراط (بإذن القناة).
 - **القرآن الكريم:** بالرسم العثماني، مع الختمة والعلامات.
@@ -78,6 +81,9 @@
 
 **Daydan** (Arabic for *a steady habit*) is an Android app for Twelver Shia believers. It brings a believer's daily needs together in one place:
 
+- **Your worship today:** the deeds of the day, and after maghrib those of the night, on one card that opens each text and lets you tick it. Dated rites follow Mafatih al-Jinan.
+- **Visitor mode:** each shrine step by step, from asking leave to the farewell, offline.
+- **Senior mode:** larger text on every screen and a shorter menu.
 - **Hijri calendar** whose day starts at maghrib in your city. Month starts follow your marja's announcement; expected starts update automatically from the Qatif Astronomy Society calendar and never override a month you confirmed.
 - **Prayer times** by the Ja'fari method, using the Qatif Astronomy Society calendar's angles, with legal midnight and an adhan alert per prayer, playing the takbir of Al-Sirat channel's adhan (with the channel's permission).
 - **Quran** in the Uthmani script, with a khatma tracker and bookmarks.
